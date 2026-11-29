@@ -419,5 +419,37 @@
       "theme": "light",
       "increase_contrast": true
     }
+  },
+  {
+    "id": "klaus",
+    "platform": "web",
+    "profile": "Retired teacher from Stuttgart, 66, reads only German, not very tech-savvy, reads slowly and carefully, uses an older Android phone.",
+    "goal": "Find a Volkslauf or Duathlon around Stuttgart in spring and find out the entry fee and whether there is an age class for him.",
+    "locale": "de-DE",
+    "geo": [
+      48.7758,
+      9.1829
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome (Chromium)",
+      "emulate": "Pixel 5",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "jana",
+    "platform": "web",
+    "profile": "Physiotherapist from Leipzig, 29, reads only German, plans her season on an iPad on the sofa, likes to save races for later.",
+    "goal": "Find a Swim & Run or a triathlon within 100 km of Leipzig next summer, save two of them and find them again under Gemerkt.",
+    "locale": "de-DE",
+    "geo": [
+      51.3397,
+      12.3731
+    ],
+    "device": {
+      "name": "iPad Mini, Safari (WebKit)",
+      "emulate": "iPad Mini",
+      "theme": "light"
+    }
   }
 ]
